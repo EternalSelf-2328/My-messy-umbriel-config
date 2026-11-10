@@ -27,6 +27,8 @@
 "Mod+B" = "spawn zen-browser"
 "Mod+N" = "spawn libreoffice"
 "Mod+Shift+B" = "spawn /home/eternalself/.local/bin/lectio"   # lector de libros (lectio)
+"Mod+Alt+G" = "spawn noctalia msg panel-toggle eternalself-2328/grimoire:buscar"     # Vademécum: buscar
+"Mod+Ctrl+G" = "spawn noctalia msg panel-toggle eternalself-2328/grimoire:tarjetas"    # Vademécum: consulta rápida
 #"Mod+M" = "spawn:tauon"
 
 # ─── Media Controls V5 ───
@@ -241,7 +243,11 @@
 "Mod+Escape" = "cheatsheet-toggle"
 # Recovers compositor keybinds if a game or remote-desktop client inhibits
 # them; works even while inhibited, so it never gets swallowed by that client.
-"Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+# 2026-11-10: was Mod+Shift+Escape, pressed by accident in Zed and left its
+# keybinds dead with no sign of why. Now a harder chord, and it goes through a
+# script that toggles and shows a notification naming the window.
+# Backup: keybinds.toml.bak-atajos-*
+"Mod+Ctrl+Shift+Escape" = { action = "spawn /home/eternalself/.local/bin/umbriel-atajos-toggle", allow_when_inhibited = true, repeat = false }
 
 # ─── Exit / Power ───
 "Ctrl+Alt+Q" = "session-quit"
