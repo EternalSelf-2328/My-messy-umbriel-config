@@ -1,59 +1,27 @@
-# ─────────────────────────────── Outputs ────────────────────────────────────
-# Configure monitor identity, mode, logical placement, scaling, HDR, VRR, and
-# workspace inventory. Run `umbriel outputs` to list names and available modes.
-# Documentation: https://docs.noctalia.dev/umbriel/outputs/
-# ────────────────────────────────────────────────────────────────────────────
+# Gestionado por el plugin Pantallas de Noctalia (eternalself-2328/pantallas).
+# Se reescribe en cada cambio: las claves que el plugin no conoce se conservan,
+# los comentarios no. Debe estar en [include] del config.toml de umbriel.
 
-# Output sections are machine-specific, so this example stays commented.
-# Uncomment the complete block below and replace DP-1 with the correct name.
-# Use a connector when the rule belongs to a port. To follow one physical
-# display between machines or ports, replace the header with its quoted Config
-# name, for example [output."Some Make Some Model ABC123"].
+[output."BOE 0x0696 Unknown"]
+mode = "1366x768@60"
+position = [1420, -200]
+scale = 1.00
+transform = "normal"
+tearing = true
+direct_scanout = true
+hdr = "auto"
+sdr_white = 203
+cyclic_workspaces = true
+workspace_axis = "vertical"
 
-[output.eDP-1]
-enabled = true                                # False removes the output but preserves its state
-mode = "1366x768@60"                        # WIDTHxHEIGHT or WIDTHxHEIGHT@HZ
-position = [1420, -200]                             # Logical top-left; omit for automatic placement
-#position = [1280, 500]                             # Logical top-left; omit for automatic placement
-scale = 1.00                                  # Logical size is mode size divided by scale
-transform = "normal"                          # normal, 90, 180, 270, or a flipped variant
-#vrr = "fullscreen"                           # Sin efecto: ningun conector expone vrr_capable (2026-10-31)
-tearing = true                                # Permit eligible fullscreen asynchronous flips
-direct_scanout = true                         # False forces composition on this output
-hdr = "auto"                                  # off, on, auto, or fullscreen
-sdr_white = 203                               # SDR reference white in cd/m2 during HDR
-#workspaces = 5                                # Anonymous fixed positions; omit for dynamic
-workspace_axis = "vertical"                 # vertical or horizontal workspace arrangement
-#min_workspaces = 4                            # Dynamic floor; rejected with a static inventory
-cyclic_workspaces = true                      # Pasar del último workspace vuelve al primero
-
-
-[output.HDMI-A-1]
-enabled = true                                # False removes the output but preserves its state
-mode = "1366x768@60"                        # WIDTHxHEIGHT or WIDTHxHEIGHT@HZ
-#mode = "1280x1024@60"                        # WIDTHxHEIGHT or WIDTHxHEIGHT@HZ
-#position = [0, 0]                             # Logical top-left; omit for automatic placement
-position = [0, 0]                             # Logical top-left; omit for automatic placement
-scale = 0.98                                  # Logical size is mode size divided by scale
-transform = "normal"                          # normal, 90, 180, 270, or a flipped variant
-#vrr = "fullscreen"                           # Sin efecto: ningun conector expone vrr_capable (2026-10-31)
-tearing = true                                # Permit eligible fullscreen asynchronous flips
-direct_scanout = true                         # False forces composition on this output
-hdr = "auto"                                  # off, on, auto, or fullscreen
-sdr_white = 203                               # SDR reference white in cd/m2 during HDR
-#workspaces = 5                                # Anonymous fixed positions; omit for dynamic
-workspace_axis = "vertical"                 # vertical or horizontal workspace arrangement
-#min_workspaces = 4                            # Dynamic floor; rejected with a static inventory
-cyclic_workspaces = true                      # Pasar del último workspace vuelve al primero
-
-# Replace the count with ["WEB", "CHAT", "MEDIA"] for named static workspaces,
-# or with "dynamic" to state the dynamic default explicitly. A dynamic output
-# can keep a minimum number of workspaces instead, so a bar always shows them:
-# [output.DP-1]
-# min_workspaces = 3                            # Dynamic floor; rejected with a static inventory
-
-# New scrolling columns on this output can use a different initial width. This
-# affects new columns only; existing columns keep their current size.
-# Documentation: https://docs.noctalia.dev/umbriel/outputs/#initial-scrolling-width
-# [output.DP-1.layout.scrolling]
-# default_width_fraction = 0.4
+[output."Samsung Electric Company S19D300 HCKF601221"]
+mode = "1366x768@60"
+position = [0, 0]
+scale = 0.98
+transform = "normal"
+tearing = true
+direct_scanout = true
+hdr = "auto"
+sdr_white = 203
+cyclic_workspaces = true
+workspace_axis = "vertical"

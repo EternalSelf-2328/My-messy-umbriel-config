@@ -249,6 +249,14 @@
 # Backup: keybinds.toml.bak-atajos-*
 "Mod+Ctrl+Shift+Escape" = { action = "spawn /home/eternalself/.local/bin/umbriel-atajos-toggle", allow_when_inhibited = true, repeat = false }
 
+# ─── Pantallas (plugin eternalself-2328/pantallas) ───
+# DPMS: corta la señal y todo queda en su sitio; no se guarda. Con todas
+# apagadas, cualquier tecla o el ratón las despierta (lo hace umbriel).
+# Mod+Alt+O: enciende o apaga la pantalla con el foco.
+# Mod+Ctrl+Shift+O: si alguna está apagada, enciende todas; si no, las apaga.
+"Mod+Alt+O" = { action = "spawn noctalia msg plugin eternalself-2328/pantallas:servicio all alternar enfocada", repeat = false }
+"Mod+Ctrl+Shift+O" = { action = "spawn noctalia msg plugin eternalself-2328/pantallas:servicio all alternar-todas", repeat = false }
+
 # ─── Exit / Power ───
 "Ctrl+Alt+Q" = "session-quit"
 "Mod+O" = "overview-toggle"
