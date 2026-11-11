@@ -13,18 +13,27 @@
 # Se usa `kitty --class <nombre>` (no --title) porque rmpc y btop reescriben el
 # título del terminal en caliente; el app_id sí se queda fijo.
 # Documentacion: https://docs.noctalia.dev/umbriel/scratchpads/#launching-an-application-on-demand
+#
+# `hide_when_empty` (2026-11-10): al cerrar la última ventana del scratchpad
+# (salir de rmpc o de btop), el scratchpad se oculta solo en vez de quedar
+# abierto y vacío; el siguiente toggle lo muestra y relanza la app de una vez.
+# Abrir a propósito un scratchpad vacío no lo oculta mientras arranca la app.
+# Documentacion: https://docs.noctalia.dev/umbriel/scratchpads/#hiding-an-emptied-scratchpad
 
 [[scratchpad]]
 name = "background"
 spawn_when_empty = "kitty --class scratch_term"
+hide_when_empty = true
 
 [[scratchpad]]
 name = "music"
 spawn_when_empty = "kitty --class scratch_music -e /home/eternalself/.local/bin/rmpc"
+hide_when_empty = true
 
 [[scratchpad]]
 name = "terminal"
 spawn_when_empty = "kitty --class scratch_btop -e btop"
+hide_when_empty = true
 
 # A `default_scratchpad` window rule can store new matching windows
 # automatically. Use "default" while the definitions above remain commented,

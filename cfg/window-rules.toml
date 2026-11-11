@@ -63,6 +63,31 @@ match.app_id = "^(code|antigravity|md\\.obsidian\\.Obsidian|kate|gns3|libreoffic
 default_maximize = true
 opacity = 0.95
 
+# ─── Opciones nuevas de 8e13926 (comentadas, para probar a mano) ───
+# dim_behind: oscurece lo que hay debajo de la ventana en su pantalla mientras
+# se muestra. 0.0–1.0, por defecto 0.0. Se suprime en el overview.
+# https://docs.noctalia.dev/umbriel/window-rules/#dim-behind
+#[[window_rule]]
+#match.app_id = "^zenity$"
+#dim_behind = 0.5
+#
+# touchpad_scroll_factor: multiplica la velocidad de scroll del touchpad en
+# esta ventana, encima de input.touchpad.scroll_factor. 0.1–10.0. La rueda
+# del ratón no se ve afectada.
+# https://docs.noctalia.dev/umbriel/window-rules/#settings-updated-while-a-window-is-open
+#[[window_rule]]
+#match.app_id = "^(brave|zen)$"
+#touchpad_scroll_factor = 1.5
+#
+# match.layout: la regla solo aplica si el workspace de la ventana usa ese
+# layout: "scrolling", "dwindle", "master" o "stacking" (uno o una lista).
+# Se actualiza al cambiar de layout o mover la ventana de workspace.
+# Ejemplo de la doc: barra de título solo en el layout stacking.
+# https://docs.noctalia.dev/umbriel/window-rules/#selectors
+#[[window_rule]]
+#match.layout = "stacking"
+#title_bar = "on"
+
 # Vesktop
 [[window_rule]]
 match.app_id = "^vesktop$"

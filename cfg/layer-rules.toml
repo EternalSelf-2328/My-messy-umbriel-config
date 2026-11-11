@@ -11,6 +11,16 @@ blur_ignore_alpha = 0.5
 blur_popups = true
 blur_optimized = false
 
+# ─── dim_behind (comentado, para probar a mano) ───
+# Oscurece lo que hay debajo de la capa en su pantalla mientras está abierta.
+# 0.0–1.0, por defecto 0.0. Las capas de encima y la propia capa no se oscurecen.
+# El nombre de la capa del lanzador: abrirlo y mirar `umbriel layers`.
+# Costo: un rectángulo semitransparente; mucho menos que el blur de arriba.
+# Documentación: https://docs.noctalia.dev/umbriel/layer-rules/#dim-behind
+#[[layer_rule]]
+#match.namespace = "^noctalia-panel$"
+#dim_behind = 0.4
+
 # undershell-wall's picker: the desktop behind it blurred; blur_ignore_alpha
 # = 0 blurs the whole transparent backdrop. blur_optimized = false
 # (2026-11-05): the optimized one reused the blurred wallpaper alone, so
