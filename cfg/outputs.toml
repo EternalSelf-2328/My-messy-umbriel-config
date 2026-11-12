@@ -4,7 +4,7 @@
 
 [output."BOE 0x0696 Unknown"]
 mode = "1366x768@60"
-position = [1420, -200]
+position = [1394, 0]
 scale = 1.00
 transform = "normal"
 tearing = true
