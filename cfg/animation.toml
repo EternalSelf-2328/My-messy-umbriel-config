@@ -26,16 +26,22 @@ easeOutCubic = [0.33, 1.0, 0.68, 1.0]
 [animation.windows_in]
 enabled = true
 #curve = "easeOutCubic"
-curve = "spring:1,900"
-effect = "glitch_in"
+curve = "spring:1,800"
+effect = "workspace_slide"
 
 [animation.windows_out]
 enabled = true
 #curve = "easeOutCubic"
-curve = "spring:1,1400"
-effect = "glitch_out"
+curve = "spring:1,800"
+effect = "workspace_slide"
 
-# effect names above must be registered as presets first
+# Deslizamiento vertical: misma curva que el cambio de workspace.
+# El shader dibuja dentro del área original de cada ventana.
+[effects.preset.workspace_slide]
+kind = "animation"
+shader = "shaders/workspace-slide.glsl"
+
+# Presets anteriores conservados para volver al glitch si se desea.
 [effects.preset.glitch_in]
 kind = "animation"
 shader = "shaders/glitch-in.glsl"
