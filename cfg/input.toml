@@ -63,7 +63,7 @@ hide_timeout_ms = 10000                         # Idle hide timeout, 0 disables;
 # Para scripts existen también `umbriel msg cursor-hide` / `cursor-show`.
 
 [input.focus]
-follows_mouse = true                           # Focus on pointer motion and Dwindle/master tiles revealed on close
+follows_mouse = "sloppy"                       # Focus on pointer entry; current syntax replaces true
 # Refuse hover focus when revealing a window would scroll farther than this
 # many viewport widths. Omit the key for no limit.
 # follows_mouse_max_scroll = 0.5
