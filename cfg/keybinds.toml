@@ -27,7 +27,7 @@
 "Mod+B" = "spawn zen-browser"
 "Mod+N" = "spawn libreoffice"
 "Mod+Shift+B" = "spawn /home/eternalself/.local/bin/lectio"   # lector de libros (lectio)
-"Mod+Alt+G" = "spawn noctalia msg panel-toggle eternalself-2328/grimoire:buscar"     # Vademécum: buscar
+"Mod+Alt+G" = "spawn /home/eternalself/.local/bin/grimoire-biblioteca"     # Biblioteca de Grimoire
 "Mod+Ctrl+G" = "spawn noctalia msg panel-toggle eternalself-2328/grimoire:tarjetas"    # Vademécum: consulta rápida
 #"Mod+M" = "spawn:tauon"
 
@@ -240,7 +240,7 @@
 "Print" = "spawn noctalia msg screenshot-region"
 
 # ─── Emergency Escape Key ───
-"Mod+Escape" = "cheatsheet-toggle"
+"Mod+Escape" = { action = "spawn noctalia msg panel-toggle eternalself-2328/umbriel-cheatsheet:cheatsheet || umbriel msg cheatsheet-toggle", repeat = false }
 # Recovers compositor keybinds if a game or remote-desktop client inhibits
 # them; works even while inhibited, so it never gets swallowed by that client.
 # 2026-11-10: was Mod+Shift+Escape, pressed by accident in Zed and left its
@@ -281,4 +281,5 @@
 "Mod+Shift+A" = "spawn noctalia msg plugin alexander/screen-toolkit:service all colorPicker"
 #"Mod+Alt+C" = "spawn:noctalia msg panel-toggle jrohland/claudecode:popout"
 #"Mod+Alt+C" = "spawn noctalia msg panel-toggle lfdominguez/claude-sessions:panel"
-"Mod+Alt+C" = "spawn noctalia msg panel-toggle ayagmar/headroom:panel"
+"Mod+Alt+C" = "spawn noctalia msg panel-toggle eternalself-2328/headroom-local:panel"
+"Mod+Alt+N" = "spawn noctalia msg panel-toggle noctalia/notes:panel"
