@@ -12,6 +12,7 @@
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
 "Alt+Space" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Alt+Space" = "spawn noctalia msg panel-toggle launcher"
+"Mod+ccedilla" = { action = "spawn noctalia msg panel-open launcher /cola", repeat = false }
 
 "Mod+Return" = "spawn kitty"
 "Mod+Shift+Return" = "spawn kitty --title fl_term"
