@@ -205,6 +205,11 @@ opacity = 0.85
 # cuesta GPU, por eso queda apagado.
 # background_render = true
 
+# Grimoire
+[[window_rule]]
+match.app_id = '^org\.grimoire\.Biblioteca$'
+default_floating = true
+
 # ─────────────── Ventana compartida en pantalla ───────────────
 # Mientras una llamada o grabación captura una ventana concreta (compartir
 # ventana por el portal, o captura de ventana), se le pone un marco verde. El
