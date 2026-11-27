@@ -1,0 +1,4 @@
+[effects.preset."import.haencyl-melt"]
+kind = "animation"
+shader = "shader.glsl"
+palette = true

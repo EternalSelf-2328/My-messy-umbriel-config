@@ -48,16 +48,11 @@ files = [
 # cfg/effects.toml o con `umbriel msg effect-*-set:<nombre>`.
 files = [
     # Generado por Noctalia; si falta se ignora
-    "/usr/share/umbriel/effects/border/pulse/effect.toml",
     "/usr/share/umbriel/effects/border/audio/effect.toml",
-    "/usr/share/umbriel/effects/window/scanlines/effect.toml",
-    "/usr/share/umbriel/effects/screen/vignette/effect.toml",
-    "/usr/share/umbriel/effects/cursor/glow/effect.toml",
     "/usr/share/umbriel/effects/cursor/trail/effect.toml",
     "/usr/share/umbriel/effects/cursor/trail-path/effect.toml",
-    "/usr/share/umbriel/effects/animation/reveal/effect.toml",
-    "/usr/share/umbriel/effects/animation/squash/effect.toml",
     "/usr/share/umbriel/effects/animation/workspace_wipe/effect.toml",
+    "noctalia-shaders.toml",
     "noctalia.toml",
 ]
 

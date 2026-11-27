@@ -1,0 +1,3 @@
+[effects.preset."import.niri-directional-close"]
+kind = "animation"
+shader = "shader.glsl"

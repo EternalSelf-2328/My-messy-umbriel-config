@@ -1,0 +1,3 @@
+[effects.preset."import.samiser-cat-map"]
+kind = "animation"
+shader = "shader.glsl"

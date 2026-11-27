@@ -1,0 +1,3 @@
+[effects.preset."import.niri-crosswarp-open"]
+kind = "animation"
+shader = "shader.glsl"

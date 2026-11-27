@@ -1,0 +1,3 @@
+[effects.preset."import.niri-colour-distance-close"]
+kind = "animation"
+shader = "shader.glsl"

@@ -12,7 +12,8 @@
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
 "Alt+Space" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Alt+Space" = "spawn noctalia msg panel-toggle launcher"
-"Mod+ccedilla" = { action = "spawn noctalia msg panel-open launcher /cola", repeat = false }
+"Mod+ccedilla" = { action = "spawn noctalia msg panel-open launcher '/cola '", repeat = false }
+"Mod+dead_acute" = { action = "spawn noctalia msg panel-open launcher '/agy '", repeat = false }
 
 "Mod+Return" = "spawn kitty"
 "Mod+Shift+Return" = "spawn kitty --title fl_term"
@@ -79,6 +80,7 @@
 "Mod+K" = "window-focus-or-workspace-down"
 
 "Mod+U" = "window-center"
+"Mod+dead_grave" = "spawn noctalia msg panel-toggle barrulus/umbriel-shaders:shaders"  # Umbriel Shaders
 "Mod+Ctrl+T" = "window-focus-switch-floating"
 "Mod+Masculine" = "window-focus-last"
 

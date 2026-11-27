@@ -1,0 +1,3 @@
+[effects.preset."import.local-glitch-out"]
+kind = "animation"
+shader = "shader.glsl"

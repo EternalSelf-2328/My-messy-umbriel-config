@@ -1,0 +1,3 @@
+[effects.preset."import.niri-static-fade-open"]
+kind = "animation"
+shader = "shader.glsl"

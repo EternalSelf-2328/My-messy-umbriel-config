@@ -1,0 +1,3 @@
+[effects.preset."import.niri-randomsquares-close"]
+kind = "animation"
+shader = "shader.glsl"

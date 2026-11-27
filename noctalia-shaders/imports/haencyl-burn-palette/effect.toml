@@ -1,0 +1,4 @@
+[effects.preset."import.haencyl-burn-palette"]
+kind = "animation"
+shader = "shader.glsl"
+palette = true

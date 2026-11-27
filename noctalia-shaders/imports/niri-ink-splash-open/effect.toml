@@ -1,0 +1,3 @@
+[effects.preset."import.niri-ink-splash-open"]
+kind = "animation"
+shader = "shader.glsl"

@@ -1,0 +1,4 @@
+[effects.preset."import.bundled-audio-border"]
+kind = "border"
+shader = "shader.glsl"
+animated = false

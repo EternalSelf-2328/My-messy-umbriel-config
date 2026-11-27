@@ -1,0 +1,4 @@
+[effects.preset."import.bundled-cursor-trail-path"]
+kind = "cursor"
+shader = "shader.glsl"
+radius = 24
